@@ -37,3 +37,9 @@
 3. Run the documented suite on Windows if cross-platform validation is required, saving exact environment and reconciliation outputs.
 4. Review the paper's contribution and scope critically; the current experiment is a small pilot and may be judged too narrow or too synthetic for acceptance.
 5. Reconfirm all conference submission details and the correct submission email before sending.
+
+## Repository synchronization note (14 December 2026)
+- [x] The active LaTeX source lists five authors and identifies Mohammed Murtaza Tajammul as corresponding author.
+- [x] Windows full-rebuild result log and four-condition comparison JSON are present under `audit/windows_acceptance_20261012_235149/`.
+- [ ] The tracked PDF has not been regenerated after the author metadata update; rebuild and visually inspect it before treating the repository as synchronized.
+- [ ] A separate newer Springer/ICWSNUCA draft reports 3.2% LSTM Top-5, whereas this IEEE/ICRFCS source and its primary artifacts report 5.6%. Reconcile run provenance before copying results between these paper versions.
